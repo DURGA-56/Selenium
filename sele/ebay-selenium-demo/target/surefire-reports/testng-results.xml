@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-19T17:52:01 IST" name="Flipkart Test Suite" finished-at="2026-04-19T17:52:22 IST" duration-ms="20563">
+    <groups>
+    </groups>
+    <test started-at="2026-04-19T17:52:01 IST" name="Flipkart Selenium Tests" finished-at="2026-04-19T17:52:22 IST" duration-ms="20563">
+      <class name="flipkart.FlipkartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:flipkart.FlipkartTest@3ce1e309]" started-at="2026-04-19T17:52:01 IST" name="setUp" finished-at="2026-04-19T17:52:04 IST" duration-ms="2880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLaunchFlipkart()[pri:1, instance:flipkart.FlipkartTest@3ce1e309]" started-at="2026-04-19T17:52:04 IST" name="testLaunchFlipkart" finished-at="2026-04-19T17:52:12 IST" duration-ms="7528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLaunchFlipkart -->
+        <test-method signature="testSearchProduct()[pri:2, instance:flipkart.FlipkartTest@3ce1e309]" started-at="2026-04-19T17:52:12 IST" name="testSearchProduct" finished-at="2026-04-19T17:52:19 IST" duration-ms="7513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchProduct -->
+        <test-method signature="testSortByPrice()[pri:3, instance:flipkart.FlipkartTest@3ce1e309]" started-at="2026-04-19T17:52:19 IST" name="testSortByPrice" finished-at="2026-04-19T17:52:21 IST" duration-ms="1558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortByPrice -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:flipkart.FlipkartTest@3ce1e309]" started-at="2026-04-19T17:52:21 IST" name="tearDown" finished-at="2026-04-19T17:52:22 IST" duration-ms="981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- flipkart.FlipkartTest -->
+    </test> <!-- Flipkart Selenium Tests -->
+  </suite> <!-- Flipkart Test Suite -->
+</testng-results>
